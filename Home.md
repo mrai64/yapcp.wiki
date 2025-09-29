@@ -1,5 +1,5 @@
-Welcome to the yapcp wiki! Home of dev diary after 3 month of md diary pages.
+Welcome to the yapcp wiki! After some try n try, i learned that this version of "wiki"
+isn't quite for my needs. When i can quickly create page and page in subfolder as in
+[dokuwiki](https://en.wikipedia.org/wiki/DokuWiki) i use it.
 
-Warning: except for that page, all the reimain are wrote in italian 🇮🇹.
-
-[Calendiario](https://github.com/mrai64/yapcp/wiki/index)
+Bye
